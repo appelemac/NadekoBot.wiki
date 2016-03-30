@@ -1,1 +1,1 @@
-Frequently Asked Questions
+Not taking any responsibility for what goes wrong~
