@@ -23,5 +23,18 @@ By default, the bot notifies when a command can't be used. To disable this, you 
 # Common Cases
 These are some common cases of particular settings of permissions.
 
+## Create a music DJ
+e.g. you only want your users to be able to see what's playing, and have a DJ role for the rest.
+- `;arc music disable all`, disable all commands of the music module for everyone.
+- `;arc music enable DJ`, give permissions to the DJ to do everything
+- `;rc "!m nowplaying" enable all`, enable the command for everyone
+- `;rc "!m getlink" enable all`, as above.
+- `;rc "!m listqueue" enable all`, as above.
+
+## Create a NSFW channel
+You want to only allow NSFW commands in the #nsfw channel.
+- `;cm nsfw diable all` disable the nsfw module in every channel.
+- `;cm nsfw enable #nsfw` re-enable the nsfw module in the #nsfw channel.
+
 
 
