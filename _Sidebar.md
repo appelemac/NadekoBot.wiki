@@ -1,1 +1,10 @@
-Not taking any responsibility for what goes wrong~
+- [Home](https://github.com/Kwoth/NadekoBot/wiki/Home)
+- How to setup your own instance of nadeko
+    - [linux guide](https://github.com/Kwoth/NadekoBot/blob/master/LinuxSetup.md)
+    - [windows guide](https://github.com/Kwoth/NadekoBot/blob/master/ComprehensiveGuide.md)
+    - [from source](https://github.com/Kwoth/NadekoBot/wiki/Building-from-source)
+- [credentials.json and data/config.json explanations](https://github.com/Kwoth/NadekoBot/wiki/Credentials.json-and-data-config.json)
+- [How to use custom reactions](https://github.com/Kwoth/NadekoBot/wiki/Custom-Reactions)
+- [Frequently Asked Questions](https://github.com/Kwoth/NadekoBot/wiki/Frequently-Asked-Questions)
+- [List of Commands](https://github.com/Kwoth/NadekoBot/blob/master/commandlist.md)
+- [Contribution guide](https://github.com/Kwoth/NadekoBot/wiki/Contributing)
